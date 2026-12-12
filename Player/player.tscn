@@ -1,20 +1,20 @@
-[gd_scene load_steps=4 format=3 uid="uid://bp7mvddhaqe72"]
+[gd_scene format=3 uid="uid://bp7mvddhaqe72"]
 
 [ext_resource type="Texture2D" uid="uid://b36whjxxordtk" path="res://Arts/player.png" id="1_7cwi6"]
-[ext_resource type="Script" path="res://Player/player.gd" id="1_kafou"]
+[ext_resource type="Script" uid="uid://bvw0di6lwuwct" path="res://Player/player.gd" id="1_kafou"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g26e4"]
 size = Vector2(32, 16)
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" unique_id=236372412]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_kafou")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=649553966]
 shape = SubResource("RectangleShape2D_g26e4")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1960499734]
 position = Vector2(-5.96046e-07, 4.76837e-07)
 scale = Vector2(0.0598131, 0.0426667)
 texture = ExtResource("1_7cwi6")

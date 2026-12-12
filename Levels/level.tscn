@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://1svn7d5pxfha" path="res://Arts/fruit.png" id="4_24etm"]
 
 [sub_resource type="SystemFont" id="SystemFont_ney28"]
+subpixel_positioning = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_axhau"]
 font = SubResource("SystemFont_ney28")
@@ -16,6 +17,7 @@ outline_color = Color(0, 0, 0, 1)
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_tuogk"]
 
 [sub_resource type="SystemFont" id="SystemFont_365ec"]
+subpixel_positioning = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_qhoma"]
 font = SubResource("SystemFont_365ec")
@@ -36,7 +38,7 @@ position = Vector2(0, 25)
 scale = Vector2(0.1, 0.1)
 texture = ExtResource("4_24etm")
 
-[node name="Fruits" type="Node2D" parent="."]
+[node name="Fruits" type="Node2D" parent="." unique_id=2046621325]
 
 [node name="Score" type="Label" parent="." unique_id=394711468]
 offset_left = 232.0
@@ -69,7 +71,7 @@ offset_bottom = 66.0
 text = "Next"
 label_settings = SubResource("LabelSettings_qhoma")
 
-[node name="GameOver" type="Label" parent="."]
+[node name="GameOver" type="Label" parent="." unique_id=997103594]
 visible = false
 z_index = 1
 offset_left = 410.0

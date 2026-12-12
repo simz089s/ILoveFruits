@@ -1,25 +1,25 @@
-[gd_scene load_steps=3 format=3 uid="uid://dcmtnovcwpi37"]
+[gd_scene format=3 uid="uid://dcmtnovcwpi37"]
 
-[ext_resource type="Script" path="res://fruit_container.gd" id="1_6mrgj"]
+[ext_resource type="Script" uid="uid://cour2cjcgbm42" path="res://fruit_container.gd" id="1_6mrgj"]
 [ext_resource type="Texture2D" uid="uid://cb2brrja4sxi6" path="res://Arts/container.png" id="1_ljt62"]
 
-[node name="FruitContainer" type="Node2D"]
+[node name="FruitContainer" type="Node2D" unique_id=348966585]
 script = ExtResource("1_6mrgj")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=507080966]
 collision_layer = 3
 collision_mask = 3
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1224161840]
 polygon = PackedVector2Array(0, 0, 0, 570, 325, 570, 325, 0, 314, 0, 314, 555, 10, 555, 10, 0)
 
-[node name="TextureRect" type="TextureRect" parent="StaticBody2D"]
+[node name="TextureRect" type="TextureRect" parent="StaticBody2D" unique_id=1223568721]
 offset_right = 332.0
 offset_bottom = 386.0
 scale = Vector2(1, 1.5)
 texture = ExtResource("1_ljt62")
 
-[node name="LimitLine" type="ColorRect" parent="."]
+[node name="LimitLine" type="ColorRect" parent="." unique_id=1602436903]
 offset_left = 10.0
 offset_top = 14.0
 offset_right = 314.0
@@ -27,9 +27,9 @@ offset_bottom = 18.0
 mouse_filter = 2
 color = Color(1, 0.498039, 0, 1)
 
-[node name="OverflowTimer" type="Timer" parent="."]
+[node name="OverflowTimer" type="Timer" parent="." unique_id=164605312]
+process_callback = 0
 wait_time = 3.0
 one_shot = true
-process_callback = 0
 
 [connection signal="timeout" from="OverflowTimer" to="." method="_on_overflow_timer_timeout"]
